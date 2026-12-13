@@ -1,0 +1,17 @@
+# 编辑器
+.idea/
+.vscode/
+
+# Go 构建产物
+*.exe
+*.test
+*.out
+bin/
+dist/
+
+# macOS
+.DS_Store
+
+# 环境变量和密钥
+.env
+.env.*
